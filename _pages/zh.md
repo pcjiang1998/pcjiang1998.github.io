@@ -25,59 +25,66 @@ redirect_from:
 <span class='anchor' id='-awards'></span>
 # 🎖 获奖
 ### 博士期间
-- *2024.12* 南京信息工程大学“**三好研究生**”
-- *2024.10* 2024年度“浦芯”精英奖学金 (南京市浦口区工信局为全南京高校发起) **<font color="red">（全校集成电路、信息工科硕博研究生共评选10人）</font>**
-- *2024.10* 南京信息工程大学“研究生优秀奖学金、学业奖学金” **二等奖**
-- *2023.12* 2022-2023学年研究生“奇安信奖学金”
-- *2023.12* 南京信息工程大学“**三好研究生**”
-- *2023.11* 南京信息工程大学“研究生优秀奖学金、学业奖学金” **一等奖** **<font color="red">（1/8，<5%）</font>**
-- *2022.11* 南京信息工程大学“研究生优秀新生奖学金、学业奖学金” **二等奖**
+- *2024.12* 南京信息工程大学“**三好研究生**”（校级）
+- *2024.10* 2024年度“浦芯”精英奖学金 **<font color="red">（全校集成电路、信息工科硕博研究生共评选10人）</font>**（省级）
+- *2024.10* 南京信息工程大学“研究生优秀奖学金、学业奖学金” **二等奖**（校级）
+- *2023.12* 2022-2023学年研究生“奇安信奖学金”（校级）
+- *2023.12* 南京信息工程大学“**三好研究生**”（校级）
+- *2023.11* 南京信息工程大学“研究生优秀奖学金、学业奖学金” **一等奖** **<font color="red">（1/8，<5%）</font>**（校级）
+- *2022.11* 南京信息工程大学“研究生优秀新生奖学金、学业奖学金” **二等奖**（校级）
 
 ### 硕士期间
-- *2021.12* 南京信息工程大学“研究生优秀奖学金、学业奖学金” **一等奖** **<font color="red">（3/68，<5%）</font>**
-- *2021.12* 南京信息工程大学“**三好研究生**”
-- *2020.12* 南京信息工程大学“研究生优秀新生奖学金、学业奖学金” **二等奖**
+- *2021.12* 南京信息工程大学“研究生优秀奖学金、学业奖学金” **一等奖** **<font color="red">（3/68，<5%）</font>**（校级）
+- *2021.12* 南京信息工程大学“**三好研究生**”（校级）
+- *2020.12* 南京信息工程大学“研究生优秀新生奖学金、学业奖学金” **二等奖**（校级）
 
 ### 本科期间
-- *2020.06* 南京信息工程大学“**优秀毕业生**”
+- *2020.06* 南京信息工程大学“**优秀毕业生**”（校级）
 - *2016.09 ~ 2020.06* 一次获**院级**“三好学生”、一次获**校级**”三好学生”
 - *2016.09 ~ 2020.06* 多次获**校级**学业奖学金
-- *2018.04* 第九届“蓝桥杯省级C/C++程序设计B组”**二等奖**
-- *2017.11* 南京信息工程大学第八届程序设计大赛中荣获**三等奖**
+- *2018.04* 第九届“蓝桥杯省级C/C++程序设计B组”**二等奖**（省级）
+- *2017.11* 南京信息工程大学第八届程序设计大赛中荣获**三等奖**（校级）
 
 
 <span class='anchor' id='-achievements'></span>
-# 📝 科研成果（更新于2026/1/20）
+# 📝 科研成果（更新于2026/5/16）
 ### 正在审理/修改
 <!--     - 📜 **论文：****Pengcheng Jiang**, Yu Xue, Ferrante Neri, Xilu Wang Mengchu Zhou. A siamese graph neural network surrogate assisted efficient evolutionary neural architecture search. (初稿中)    -->
-<!--     - 📜 **论文：****Pengcheng Jiang**, Yu Xue, Ferrante Neri, Mohamed Wahib, Peng Chen. Evolutionary neural architecture search with homogeneous-assisted confidence ensemble prediction. (初稿中)    -->
+- 📜 **论文：****Pengcheng Jiang**, Yu Xue, Ferrante Neri, Mohamed Wahib, Peng Chen. Evolutionary neural architecture search based on multi-surrogate ensemble and confidence prediction. (修改中)
+- 📜 **论文：****Pengcheng Jiang**, Yu Xue, Ferrante Neri. Multi-objective evolutionary neural architecture search based on rank surrogate and diversity enhancement (撰写中)
 - 📜 **论文：****Pengcheng Jiang**, Yu Xue, Ferrante Neri, Yong Zhang, Dunwei Gong, Peng Chen, Mohamed Wahib. Evolutionary neural architecture search based on pairwise surrogate model with architecture augmentation[J]. *IEEE Transactions on Cybernetics*. (2026年1月3日提交) ``Trans`` ``SCI`` ``中科院一区TOP`` ``JCR Q1`` ``IF：10.5`` ``CCF-B`` ``CAAI-A``
 - 📜 **论文：****Pengcheng Jiang**, Yu Xue, Ferrante Neri, Yong Zhang, Dunwei Gong. Rank surrogate-assisted dual-level evolutionary multi-objective neural architecture search[J]. *IEEE Transactions on Computers*. (2026年1月10日提交) ``Trans`` ``SCI`` ``中科院二区`` ``JCR Q1`` ``IF：3.8`` ``CCF-A``
 - 📜 **论文：**Yu Xue(导师), **Pengcheng Jiang**, Zhenman Zhang, Mengchu Zhou. Neural architecture search based on a surrogate model with similarity measurement[J]. *IEEE Transactions on Systems, Man and Cybernetics: Systems*. (2025年12月17日获得大修重投意见) ``Trans`` ``SCI`` ``中科院一区TOP`` ``JCR Q1`` ``IF：8.7`` ``CCF-B`` ``CAAI-B``
 <!--     - 📜 **论文：****Pengcheng Jiang**, Yu Xue, Yandan Xu. Multi-objective self-adaptive PSO for classification in intrusion detection with high-dimensional, unbalanced and cost-sensitive data[J]. *Engineering Applications of Artificial Intelligence*. (2025年1月15日投稿) ``SCI`` ``中科院一区TOP`` ``JCR Q1`` ``IF：8`` ``CCF-C`` ``CAAI-C``    -->
 
 ### 已发表/出版
-- 📜 **论文：**Yu Xue(导师), **Pengcheng Jiang**, Chenchen Zhu, Yong Zhang, Ran Cheng, Kaizhou Gao, Dunwei Gong. A multi-objective evolutionary algorithm based on bi-population with uniform sampling for neural architecture search[J]. *IEEE Transactions on Neural Networks and Learning Systems*, 2026, Early Access. [DOI: 10.1109/TNNLS.2026.3659508](https://doi.org/10.1109/TNNLS.2026.3659508) [[下载PDF]](./files/paper/TNNLS-2026.pdf) ``Trans`` ``SCI`` ``中科院一区TOP`` ``JCR Q1`` ``IF：8.9`` ``CCF-B`` ``CAAI-A``
-- 📜 **论文：**Yu Xue(导师), **Pengcheng Jiang**, Chenchen Zhu, MengChu Zhou, Mohamed Wahib, Moncef Gabbouj. A pairwise comparison relation-assisted multi-objective evolutionary neural architecture search method with multi-population mechanism[J]. *IEEE Transactions on Systems, Man and Cybernetics: Systems*, 2026, Early Access. [DOI: 10.1109/TSMC.2025.3647894](https://doi.org/10.1109/TSMC.2025.3647894) [[Arxiv]](https://arxiv.org/abs/2407.15600) [[下载PDF]](https://arxiv.org/pdf/2407.15600) ``Trans`` ``SCI`` ``中科院一区TOP`` ``JCR Q1`` ``IF：8.7`` ``CCF-B`` ``CAAI-B`` ``被引4``
+- 📜 **论文：**Yu Xue(导师), **Pengcheng Jiang**, Chenchen Zhu, Yong Zhang, Ran Cheng, Kaizhou Gao, Dunwei Gong. A multiobjective evolutionary algorithm based on bipopulation with uniform sampling for neural architecture search[J]. *IEEE Transactions on Neural Networks and Learning Systems*, 2026, Early Access. [DOI: 10.1109/TNNLS.2026.3659508](https://doi.org/10.1109/TNNLS.2026.3659508) [[Arxiv]](https://arxiv.org/abs/2602.08513) [[下载PDF]](./files/paper/TNNLS-2026.pdf) ``Trans`` ``SCI`` ``中科院一区TOP`` ``JCR Q1`` ``IF：8.9`` ``CCF-B`` ``CAAI-A``
+- 📜 **论文：**Yu Xue(导师), **Pengcheng Jiang**, Chenchen Zhu, MengChu Zhou, Mohamed Wahib, Moncef Gabbouj. A pairwise comparison relation-assisted multi-objective evolutionary neural architecture search method with multi-population mechanism[J]. *IEEE Transactions on Systems, Man and Cybernetics: Systems*, 2026, Early Access. [DOI: 10.1109/TSMC.2025.3647894](https://doi.org/10.1109/TSMC.2025.3647894) [[Arxiv]](https://arxiv.org/abs/2407.15600) [[下载PDF]](./files/paper/TSMC-2026.pdf) ``Trans`` ``SCI`` ``中科院一区TOP`` ``JCR Q1`` ``IF：8.7`` ``CCF-B`` ``CAAI-B`` ``被引10``
 - 📜 **论文：**Yixia Zhang, Ferrante Neri, Xilu Wang, **Pengcheng Jiang**, Yu Xue. Evolutionary channel pruning for style-based generative adversarial networks[C]. *International Journal of Neural Systems*, 2025: 2550070. [DOI: 10.1142/S0129065725500704](https://doi.org/10.1142/S0129065725500704) [[下载PDF]](./files/paper/IJNS-yxzhang2025.pdf) ``SCI`` ``中科院一区TOP`` ``JCR Q1`` ``IF：6.4``
 - 📜 **论文：****Pengcheng Jiang**, Yu Xue, Ferrante Neri. Homogeneous architecture augmentation and confidence prediction for evolutionary neural architecture search[C]. *2025 IEEE Congress on Evolutionary Computation*. Hangzhou, China: IEEE, 2025: 1-8. [DOI: 10.1109/CEC65147.2025.11043091](https://doi.org/10.1109/CEC65147.2025.11043091) [[下载PDF]](./files/paper/CEC-2025.pdf) ``国际会议`` ``Oral`` ``CAAI-C``
-- 📜 **论文：****Pengcheng Jiang**, Yu Xue, Ferrante Neri. Score predictor-assisted evolutionary neural architecture search[J]. *IEEE Transactions on Emerging Topics in Computational Intelligence*, 2025, Early Access. [DOI: 10.1109/TETCI.2025.3526179](https://doi.org/10.1109/TETCI.2025.3526179) [[下载PDF]](./files/paper/TETCI-2025.pdf) ``Trans`` ``SCI`` ``中科院二区`` ``JCR Q1`` ``IF：5.3`` ``CAAI-B`` ``被引16``
-- 📜 **论文：****Pengcheng Jiang**, Ferrante Neri, Yu Xue, Ujjwal Maulik. A generalised attention mechanism to enhance the accuracy performance of neural networks[J]. *International Journal of Neural Systems*, 2024, 34(12): 2450063. [DOI: 10.1142/S0129065724500631](https://doi.org/10.1142/S0129065724500631) [[下载PDF]](./files/paper/IJNS-2024.pdf) ``SCI`` ``中科院二区`` ``JCR Q1`` ``IF2024：6.6`` ``CAAI-B`` ``被引16``
+- 📜 **论文：****Pengcheng Jiang**, Yu Xue, Ferrante Neri. Score predictor-assisted evolutionary neural architecture search[J]. *IEEE Transactions on Emerging Topics in Computational Intelligence*, 2025, Early Access. [DOI: 10.1109/TETCI.2025.3526179](https://doi.org/10.1109/TETCI.2025.3526179) [[下载PDF]](./files/paper/TETCI-2025.pdf) ``Trans`` ``SCI`` ``中科院二区`` ``JCR Q1`` ``IF：5.3`` ``CAAI-B`` ``被引23``
+- 📜 **论文：****Pengcheng Jiang**, Ferrante Neri, Yu Xue, Ujjwal Maulik. A generalised attention mechanism to enhance the accuracy performance of neural networks[J]. *International Journal of Neural Systems*, 2024, 34(12): 2450063. [DOI: 10.1142/S0129065724500631](https://doi.org/10.1142/S0129065724500631) [[下载PDF]](./files/paper/IJNS-2024.pdf) ``SCI`` ``中科院二区`` ``JCR Q1`` ``IF2024：6.6`` ``CAAI-B`` ``被引23``
 - 📜 **论文：****蒋鹏程**,薛羽.基于排序得分预测的演化神经架构搜索方法[J].*计算机学报*, 2024, 47(11), 2522-2535. [[下载PDF]](./files/paper/cjc-202411.pdf) ``中文核心`` ``CCF-A`` ``CAAI-A``
-- 📜 **论文：****Pengcheng Jiang**, Yu Xue, Ferrante Neri, Mohamed Wahib. Surrogate-assisted evolutionary neural architecture search with isomorphic training and prediction[C]//*2024 International Conference on Intelligent Computing (ICIC)*. Tianjing, China: Springer Nature, 2024, 14863: 191–203. [DOI: 10.1007/978-981-97-5581-3_16](https://doi.org/10.1007/978-981-97-5581-3_16) [[下载PDF]](./files/paper/ICIC-2024.pdf) ``国际会议`` ``Oral`` ``CCF-C`` ``被引4``
-- 📜 **论文：****Pengcheng Jiang**, Yu Xue, Ferrante Neri. Continuously evolving dropout with multi-objective evolutionary optimisation[J]. *Engineering Applications of Artificial Intelligence*, 2023, 124: 106504. [DOI: 10.1016/j.engappai.2023.106504](https://doi.org/10.1016/j.engappai.2023.106504) [[下载PDF]](./files/paper/EAAI-2023.pdf) ``SCI`` ``中科院一区TOP`` ``JCR Q1`` ``IF2023：7.5`` ``被引15`` ``CCF-C`` ``CAAI-C``
-- 📜 **论文：****Pengcheng Jiang**, Yu Xue, Ferrante Neri. Convolutional neural network pruning based on multi-objective feature map selection for image classification[J]. *Applied Soft Computing*, 2023: 110229. [DOI: 10.1016/j.asoc.2023.110229](https://doi.org/10.1016/j.asoc.2023.110229) [[下载PDF]](./files/paper/ASOC-2023.pdf) ``SCI`` ``中科院一区TOP`` ``JCR Q1`` ``IF2023：7.2`` ``被引49`` ``CAAI-C``
+- 📜 **论文：****Pengcheng Jiang**, Yu Xue, Ferrante Neri, Mohamed Wahib. Surrogate-assisted evolutionary neural architecture search with isomorphic training and prediction[C]//*2024 International Conference on Intelligent Computing (ICIC)*. Tianjing, China: Springer Nature, 2024, 14863: 191–203. [DOI: 10.1007/978-981-97-5581-3_16](https://doi.org/10.1007/978-981-97-5581-3_16) [[下载PDF]](./files/paper/ICIC-2024.pdf) ``国际会议`` ``Oral`` ``CCF-C`` ``被引6``
+- 📜 **论文：****Pengcheng Jiang**, Yu Xue, Ferrante Neri. Continuously evolving dropout with multi-objective evolutionary optimisation[J]. *Engineering Applications of Artificial Intelligence*, 2023, 124: 106504. [DOI: 10.1016/j.engappai.2023.106504](https://doi.org/10.1016/j.engappai.2023.106504) [[下载PDF]](./files/paper/EAAI-2023.pdf) ``SCI`` ``中科院一区TOP`` ``JCR Q1`` ``IF2023：7.5`` ``被引17`` ``CCF-C`` ``CAAI-C``
+- 📜 **论文：****Pengcheng Jiang**, Yu Xue, Ferrante Neri. Convolutional neural network pruning based on multi-objective feature map selection for image classification[J]. *Applied Soft Computing*, 2023: 110229. [DOI: 10.1016/j.asoc.2023.110229](https://doi.org/10.1016/j.asoc.2023.110229) [[下载PDF]](./files/paper/ASOC-2023.pdf) ``SCI`` ``中科院一区TOP`` ``JCR Q1`` ``IF2023：7.2`` ``被引52`` ``CAAI-C``
 - 📜 **论文：**Yu Xue(导师), **Pengcheng Jiang**, Ferrante Neri, Jiayu Liang. A multi-objective evolutionary approach based on graph-in-graph for neural architecture search of convolutional neural networks[J]. *International Journal of Neural Systems*, 2021, 31(09): 2150035. [DOI: 10.1142/S0129065721500350](https://doi.org/10.1142/S0129065721500350) [[下载PDF]](./files/paper/IJNS-2021.pdf) ``SCI`` ``中科院二区`` ``JCR Q1`` ``IF2021：6.325`` ``被引117`` ``CAAI-B``
+<!--     
 - 📜 **论文：****Pengcheng Jiang**, Yu Xue. A distributed secret sharing method with QR code based on information hiding[J]. *Journal of Cyber Security*, 2021, 3(4): 217-225. [DOI: 10.32604/jcs.2021.026022](https://doi.org/10.32604/jcs.2021.026022) [[下载PDF]](./files/paper/JCC-2022.pdf)
 - 📰 **软著：**安全二维码生成系统V1.0（2021SR0885987）
 - 📜 **论文：****蒋鹏程**,熊礼治,韩啸.一种基于内容保护与优化识别的二维码方案[J].*软件导刊*,2019,18(02):119-122. [[下载PDF]](./files/paper/SoftwareGuide-2019.pdf) [[知网链接]](https://kns.cnki.net/kcms2/article/abstract?v=YoFA4grnCX4wQYh6LuLmGYuLa1BxBkb1fndLONcISVT6xQjZ2ehzb07VH4dlH6qU55qtfZOmI_7nJUZBRhg9pJkPuhodvDWKt5Hu2g6ptgvHWFVWO5AkTwzDm89Lip7CLVjmveick9ctD47fOuQ-bg==) ``CCF计算领域高质量期刊T3`` ``SCD``
 - 📜 **论文：**韩啸,熊礼治,**蒋鹏程**,宋婷婷.一种密文图像安全性评价方案[J].*计算机应用与软件*,2019(03):148-153. [[下载PDF]](./files/paper/CAS-2019.pdf) [[知网链接]](https://kns.cnki.net/kcms2/article/abstract?v=YoFA4grnCX7wc9Xnndm6XwTtFTGEnh4EcMDP_MtedNKyvw9NgNY-xb6ALV4kk3MRqBkT4pYZv_zUvdsEK2T8XdrY-juzvmV_PA4JkNKfQ2DkGK6-PK8OiHs5ZvzuWu3ilNpLp1fY0mHDN11nCwoQ1g==) ``中文核心``
 - 📑 **专利：**熊礼治(导师),**蒋鹏程**,王乐,韩啸,汤琳俪,曹梦琦.一种基于精准定位和安全扫码的共享单车计费方法[P]. CN109242645A,2019-01-18. [[下载PDF]](./files/paper/patent-2019.pdf) [[知网链接]](https://kns.cnki.net/kcms2/article/abstract?v=YoFA4grnCX4lF5iSTPVzIEftr2rGq8LgeLAfR4A01oifAMSPEG1NWqqEeq60hHNI3mM5gKIu1qyUc77LtO8djxmJS4KW-CuvWzPFDGARfD6wgdlrqPZP7yY4d28Lk9WiGj_XtaQDdCw=)
 - 📰 **软著：**一种密文图像安全性评价软件V1.0（2019SR0588758）
-
+    -->
 
 <span class='anchor' id='-services'></span>
 # 📌 社会服务
+
+担任以下会议的分会主席 (Session Chair)：
+- 📃 “Nature-Inspired Intelligent Computing, Optimization and Applications” in *2024 International Conference on Intelligent Computing (ICIC)* 主持分会``CCF-C``
+- 📃 “Data-driven evolutionary neural architecture search and generative model optimization for complex systems” in 8th International Conference on Data-driven Optimization of Complex Systems (DOCS 2026) 正在协助征稿
+
 担任以下期刊的审稿人：
 - 📙 IEEE Transactions on Neural Networks and Learning Systems ``SCI一区`` ``IF:10.2``
 - 📙 IEEE Transactions on Industrial Informatics ``SCI一区`` ``IF:11.7``
@@ -93,10 +100,6 @@ redirect_from:
 - 📙 Neural Processing Letters ``SCI四区`` ``IF:2.6``
 - 📙 Peer-to-Peer Networking and Applications ``SCI四区`` ``IF:3.3``
 
-
-担任以下会议的分会主席 (Session Chair)：
-- 📃 “Nature-Inspired Intelligent Computing, Optimization and Applications” in *2024 International Conference on Intelligent Computing (ICIC)* ``CCF-C``
-
 担任以下会议的审稿人：
 - 📃 7th International Conference on Artificial Intelligence and Security
 - 📃 8th International Conference on Artificial Intelligence and Security
@@ -106,11 +109,14 @@ redirect_from:
 
 <span class='anchor' id='-grants'></span>
 # 💬 项目经历
+- *2026.06 - 2027.05* 启东惠生海工装备有限公司（横向课题）管道数据智能处理**（第一负责人）**
 - *2024.01 ~ 2027.12* 国家自然科学基金（面上项目）基于高效代理模型的多目标多任务演化深层神经网络研究（参与）
 - *2019.04 ~ 2022.12* 国家自然科学基金（面上项目）基于自适应演化计算的大规模特征选择研究（参与）
 - *2020.10 ~ 2022.03* 中国**集团公司第**研究所（横向课题）工业机器人协同开发平台集成服务总线开发（参与）
 - *2020.04 ~ 2020.10* 数据科学与智慧软件江苏省重点建设实验室（开放课题）基于演化计算的大规模无人机协同电子对抗关键技术 （参与）
 - *2017.04 ~ 2019.04* 大学生创新训练项目（学生团队项目）基于精准定位和安全扫码的共享单车计费系统（第一负责人）
+
+<!--     
 
 <span class='anchor' id='-skills'></span>
 # 🔥 技术优势
@@ -158,3 +164,5 @@ redirect_from:
 **项目描述：**此项目内容为编写教务管理系统，对学生信息、选课信息、学生成绩等内容进行管理。项目是基于.NET4.0平台写的，是使用C#语言编写的WinForm程序，数据库使用的是SQL Server。项目中使用了MVC结构，并合理使用了一些设计模式思想。项目中有对数据的加密处理和对数据的校验，功能比较完备，并能保证安全稳定运行。
 
 **责任描述：**职务为小组组长，主要职责为对组员进行合理分工、做好API接口的规范要求以及设定遵循设计模式的规范要求，负责定义各个接口、编写数据访问层和业务层代码，以及对整体程序进行联调。
+
+    -->

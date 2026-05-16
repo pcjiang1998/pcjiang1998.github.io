@@ -24,12 +24,12 @@ main:
     title_en: "Grants"
     title_zh: "项目经历"
 
-  - url: "#-skills"
-    title_en: "Skills"
-    title_zh: "技术优势"
+#  - url: "#-skills"
+#    title_en: "Skills"
+#    title_zh: "技术优势"
 
-  - url: "#-projects"
-    title_en: "Projects"
-    title_zh: "开发经历"
+#  - url: "#-projects"
+#    title_en: "Projects"
+#    title_zh: "开发经历"
 
 

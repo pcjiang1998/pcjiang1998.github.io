@@ -79,11 +79,17 @@ redirect_from:
     -->
 
 <span class='anchor' id='-services'></span>
-# 📌 社会服务
+# 📌 学术服务
 
 担任以下会议的分会主席 (Session Chair)：
 - 📃 “Nature-Inspired Intelligent Computing, Optimization and Applications” in *2024 International Conference on Intelligent Computing (ICIC)* 主持分会``CCF-C``
 - 📃 “Data-driven evolutionary neural architecture search and generative model optimization for complex systems” in 8th International Conference on Data-driven Optimization of Complex Systems (DOCS 2026) 正在协助征稿
+
+作以下报告：
+- 📃 基于多目标特征图选择的卷积神经网络剪枝, 第七届智能优化与调度学术会议, 江苏省无锡市, 2024-05-18 至 2024-05-19 (会议分组报告)
+- 📃 Surrogate-assisted evolutionary neural architecture search with isomorphic training and prediction, 2024 International Conference on Intelligent Computing (ICIC), 天津市, 2024-08-05 至 2024-08-08 (会议分组报告)
+- 📃 Homogeneous architecture augmentation and confidence prediction for evolutionary neural architecture search, 2025 IEEE Congress on Evolutionary Computation (CEC), 浙江省杭州市, 2025-06-08 至 2025-06-12 (会议分组报告)
+- 📃 基于均匀采样的双种群演化多目标神经网络架构搜索算法, 第九届智能优化与调度学术会议, 广东省广州市, 2026-05-14 至 2026-05-17 (会议分组报告)
 
 担任以下期刊的审稿人：
 - 📙 IEEE Transactions on Neural Networks and Learning Systems ``SCI一区`` ``IF:10.2``

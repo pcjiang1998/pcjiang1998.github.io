@@ -85,6 +85,12 @@ Served as a session chair for the following conferences:
 - 📃 "Nature-Inspired Intelligent Computing, Optimization and Applications" in *2024 International Conference on Intelligent Computing (ICIC)* ``CCF-C``
 - 📃 “Data-driven evolutionary neural architecture search and generative model optimization for complex systems” in 8th International Conference on Data-driven Optimization of Complex Systems (DOCS 2026)
 
+Had following presentations:
+- 📃 基于多目标特征图选择的卷积神经网络剪枝, 第七届智能优化与调度学术会议, Wuxi, Jiangsu, 2024-05-18/2024-05-19 (Sub-Session)
+- 📃 Surrogate-assisted evolutionary neural architecture search with isomorphic training and prediction, 2024 International Conference on Intelligent Computing (ICIC), Tianjin, 2024-08-05/2024-08-08 (Sub-Session)
+- 📃 Homogeneous architecture augmentation and confidence prediction for evolutionary neural architecture search, 2025 IEEE Congress on Evolutionary Computation (CEC), Hangzhou, Zhejiang, 2025-06-08/2025-06-12 (Special Session)
+- 📃 基于均匀采样的双种群演化多目标神经网络架构搜索算法, 第九届智能优化与调度学术会议, Guangzhou, Guangdong, 2026-05-14/2026-05-17 (Sub-Session)
+
 Served as a reviewer for the following journals:
 - 📙 IEEE Transactions on Neural Networks and Learning Systems ``IF:10.2``
 - 📙 IEEE Transactions on Industrial Informatics ``IF:11.7``

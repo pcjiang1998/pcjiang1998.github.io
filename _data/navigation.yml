@@ -18,7 +18,7 @@ main:
 
   - url: "#-services" 
     title_en: "Services"
-    title_zh: "社会服务"    
+    title_zh: "学术服务"    
 
   - url: "#-grants" 
     title_en: "Grants"

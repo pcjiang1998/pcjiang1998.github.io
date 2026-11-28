@@ -83,7 +83,7 @@ redirect_from:
 
 担任以下会议的分会主席 (Session Chair)：
 - 📃 “Nature-Inspired Intelligent Computing, Optimization and Applications” in *2024 International Conference on Intelligent Computing (ICIC)* 主持分会``CCF-C``
-- 📃 “Data-driven evolutionary neural architecture search and generative model optimization for complex systems” in 8th International Conference on Data-driven Optimization of Complex Systems (DOCS 2026) 正在协助征稿
+- 📃 “Data-driven evolutionary neural architecture search and generative model optimization for complex systems” in 8th International Conference on Data-driven Optimization of Complex Systems (DOCS 2026)
 
 作以下报告：
 - 📃 基于多目标特征图选择的卷积神经网络剪枝, 第七届智能优化与调度学术会议, 江苏省无锡市, 2024-05-18 至 2024-05-19 (会议分组报告)
@@ -106,14 +106,6 @@ redirect_from:
 - 📙 Neural Processing Letters ``SCI四区`` ``IF:2.6``
 - 📙 Peer-to-Peer Networking and Applications ``SCI四区`` ``IF:3.3``
 
-<<<<<<< Updated upstream
-=======
-
-担任以下会议的分会主席 (Session Chair)：
-- 📃 “Nature-Inspired Intelligent Computing, Optimization and Applications” in *2024 International Conference on Intelligent Computing (ICIC)* ``CCF-C``
-- 📃 “Data-Driven Evolutionary Neural Architecture Search and Generative Model Optimization for Complex Systems” in *8th International Conference on Data-driven Optimization of Complex Systems (DOCS 2026)* ``CCF-C``
-
->>>>>>> Stashed changes
 担任以下会议的审稿人：
 - 📃 7th International Conference on Artificial Intelligence and Security
 - 📃 8th International Conference on Artificial Intelligence and Security
